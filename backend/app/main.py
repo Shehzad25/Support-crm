@@ -14,13 +14,16 @@ app = FastAPI(
 )
 
 # CORS Configuration
+from fastapi.middleware.cors import CORSMiddleware
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
         "https://support-crm-ochre-seven.vercel.app",
+        "https://support-crm-shehzad1.vercel.app",
     ],
-    allow_credentials=False,
+    allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
