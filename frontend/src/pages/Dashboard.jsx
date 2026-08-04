@@ -23,7 +23,7 @@ function Dashboard() {
 
   async function fetchTickets() {
     try {
-      const response = await api.get("/tickets", {
+      const response = await api.get("/tickets/", {
         params: {
           search: search || undefined,
           status: status || undefined,

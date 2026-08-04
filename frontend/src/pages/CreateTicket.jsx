@@ -25,7 +25,7 @@ function CreateTicket() {
     e.preventDefault();
 
     try {
-      await api.post("/tickets", form);
+      await api.post("/tickets/", form);
 
       toast.success("Ticket created successfully!");
 
