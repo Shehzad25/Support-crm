@@ -7,7 +7,7 @@ A full-stack Customer Support CRM application built with **FastAPI**, **React**,
 ## 🌐 Live Demo
 
 ### Frontend
-https://support-crm-shehzad1.vercel.app/frontend
+https://support-crm-shehzad1.vercel.app
 
 ### Backend API
 https://support-crm-production-e04a.up.railway.app
