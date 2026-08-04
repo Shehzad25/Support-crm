@@ -1,126 +1,90 @@
 # 🚀 Support CRM
 
-A full-stack Customer Support CRM application built with **FastAPI**, **React**, and **SQLite**. The application allows users to create, manage, update, search, filter, and delete customer support tickets through a clean and responsive interface.
+A full-stack Customer Support CRM application built with **FastAPI**, **React**, **SQLite**, and **Tailwind CSS**.
 
 ---
 
-## 📌 Features
+## 🌐 Live Demo
+
+### Frontend
+https://support-crm-shehzad1.vercel.app/frontend
+
+### Backend API
+https://support-crm-production-e04a.up.railway.app
+
+### API Documentation
+https://support-crm-production-e04a.up.railway.app/docs
+
+---
+
+## 📂 GitHub Repository
+
+https://github.com/Shehzad25/Support-crm
+
+---
+
+## ✨ Features
 
 - ✅ Create Support Tickets
 - ✅ View All Tickets
-- ✅ Update Ticket Status
-- ✅ Delete Tickets
 - ✅ Search Tickets
 - ✅ Filter Tickets by Status
-- ✅ Auto-Generated Ticket IDs (TKT-001, TKT-002, ...)
-- ✅ Responsive User Interface
-- ✅ Toast Notifications
-- ✅ Loading State
-- ✅ Empty State Handling
+- ✅ View Ticket Details
+- ✅ Update Ticket Status
+- ✅ Delete Tickets
+- ✅ Responsive UI
+- ✅ REST API using FastAPI
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 ### Frontend
-- React
+- React.js
 - Vite
 - Tailwind CSS
 - Axios
-- React Router DOM
+- React Router
 - React Hot Toast
 
 ### Backend
 - FastAPI
 - SQLAlchemy
 - Pydantic
-- SQLite
 - Uvicorn
 
----
+### Database
+- SQLite
 
-## 📂 Project Structure
-
-```
-Support-crm/
-│
-├── backend/
-│   ├── app/
-│   │   ├── models/
-│   │   ├── routers/
-│   │   ├── schemas/
-│   │   ├── crud.py
-│   │   ├── database.py
-│   │   └── main.py
-│   └── requirements.txt
-│
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   └── package.json
-│
-└── README.md
-```
+### Deployment
+- Frontend → Vercel
+- Backend → Railway
 
 ---
 
-## ⚙️ Installation
+## Installation
 
-### Clone Repository
-
-```bash
-git clone https://github.com/Shehzad25/Support-crm.git
-```
-
-```bash
-cd Support-crm
-```
-
----
-
-## 🔧 Backend Setup
+### Backend
 
 ```bash
 cd backend
-```
 
-Create a virtual environment
+python -m venv .venv
 
-```bash
-python -m venv venv
-```
+.venv\Scripts\activate
 
-Activate it
-
-### Windows
-
-```bash
-venv\Scripts\activate
-```
-
-Install dependencies
-
-```bash
 pip install -r requirements.txt
-```
 
-Run the backend
-
-```bash
 uvicorn app.main:app --reload
 ```
 
-Backend will start at
+Backend
 
 ```
 http://127.0.0.1:8000
 ```
 
-Swagger Documentation
+Swagger
 
 ```
 http://127.0.0.1:8000/docs
@@ -128,27 +92,17 @@ http://127.0.0.1:8000/docs
 
 ---
 
-## 💻 Frontend Setup
-
-Open another terminal
+### Frontend
 
 ```bash
 cd frontend
-```
 
-Install dependencies
-
-```bash
 npm install
-```
 
-Run the frontend
-
-```bash
 npm run dev
 ```
 
-Frontend will start at
+Frontend
 
 ```
 http://localhost:5173
@@ -156,52 +110,31 @@ http://localhost:5173
 
 ---
 
-## 📸 Application Screens
-
-- Dashboard
-- Create Ticket
-- Ticket Details
-- Search & Filter
-- Update Ticket Status
-- Delete Ticket
-
----
-
-## 🔄 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
-|----------|-----------------------|-----------------------------|
-| POST | `/api/tickets` | Create Ticket |
-| GET | `/api/tickets` | Get All Tickets |
-| GET | `/api/tickets/{id}` | Get Ticket by ID |
-| PUT | `/api/tickets/{id}` | Update Ticket Status |
-| DELETE | `/api/tickets/{id}` | Delete Ticket |
+|---------|----------|-------------|
+| GET | /api/tickets | Get all tickets |
+| GET | /api/tickets/{id} | Get ticket |
+| POST | /api/tickets | Create ticket |
+| PUT | /api/tickets/{id} | Update ticket |
+| DELETE | /api/tickets/{id} | Delete ticket |
 
 ---
 
-## ✨ Future Improvements
+## Future Improvements
 
-- User Authentication (JWT)
-- Role-Based Access Control
-- Email Notifications
-- Ticket Priority
-- Ticket Categories
-- Dashboard Analytics
+- Authentication
 - Pagination
-- Sorting
-- PostgreSQL Support
-- Docker Deployment
+- Email Notifications
+- File Attachments
+- Analytics Dashboard
+- Role Based Access
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Shehzad Khan**
 
 GitHub: https://github.com/Shehzad25
-
----
-
-## ⭐ If you like this project
-
-Give it a ⭐ on GitHub.
